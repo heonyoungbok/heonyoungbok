@@ -25,7 +25,7 @@
 |---|---|
 | **전공** | 그리스·불가리아학 (문학사) |
 | **이중전공** | 광고ㆍPRㆍ브랜딩 (커뮤니케이션학사) |
-| **Notion** | [복헌영_Itwill 머신러닝을 활용한 데이터 분석 부트캠프](https://hybok.notion.site/_Itwill-391ff4716ae78074bc57df6bbfd0df06?source=copy_link) <br/>[CreamyView 프로젝트](https://app.notion.com/p/Itwill-3d5a23a3eb3b804a8883fc81ac4367d9?source=copy_link)|
+| **Notion** | [복헌영_Itwill 머신러닝을 활용한 데이터 분석 부트캠프](https://hybok.notion.site/_Itwill-391ff4716ae78074bc57df6bbfd0df06?source=copy_link) <br/>[CreamyView 프로젝트](https://creamyview.notion.site/Itwill-CreamyView-3d5a23a3eb3b804a8883fc81ac4367d9?source=copy_link)|
 | **이메일** | heonyoungbok@gmail.com <br/>gjsdud822@naver.com |
 
 ---
